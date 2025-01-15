@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="output.css"/>
+    <title>9/3Cratos</title>
+</head>
+<body style="background-color: gainsboro;">
+    
+    <!-- Header -->
+<header class="w-full h-[420px] bg-home bg-cover bg-center" style="background-image: url('/bg.jpeg'); background-size: cover; background-position: center;" >
+    <div class="w-full h-full flex flex-col justify-center items-center">
+        <img src="logo.jpg"
+         alt="Logo 9/3Cratos"
+         class="w-32 h-32 rounded-full shadow-lg hover:scale-110 duration-200" 
+         >
+         <h1 class="text-4xl mt-4 mb-2 font-bold text-white">Cratos</h1>
+        <span class="text-white font-medium">Rua Dr Miguel Lima Verde 533, Crato, Ceara</span>
+
+        <div class="bg-green-600 px-4 py-1 mt-2 rounded-lg" id="date-span">
+            <span class="text-white font-medium">
+                Seg,Ter,Qui,Sex 8:00 ás 13:00 e 17:00 ás 22:00
+            </span>
+        </div>
+        <div class="bg-green-600 mt-2 px-4 py-1 rounded-lg" id="date-span2">
+            <span class="text-white font-medium">
+                Sábado e Domingo 17:00 á 22:00
+            </span>
+        </div>
+        
+    </div>
+</header>
+    <!-- Fim Header  -->
+
+    
+    <h2 class="font-bold text-2xl md:text-3xl my-5 mx-auto px-2 max-w-7xl">
+        Drinks Mágicos
+    </h2>
+    <!--Inicio Menu-->
+    <div id="menu">
+
+        <main class="grid grid-cols-1 gap-7 md:gap-10 mx-auto max-w-7xl md:grid-cols-2 px-2 mb-16">
+            <!--Produto Item-->
+           <div class="flex gap-2">
+            <img src="drink.jpg"
+             alt="Drink Mágico"
+             class="w-28 h-28 rounded-md shadow-sm hover:scale-110 hover:-rotate-2 duration-300"
+             >
+            <div>
+                <p class="font-bold">Drink Mágico</p>
+                <p class="text-sm"> Drink com um sabor mágico com sabores únicos a sua escolha</p>
+                <div class="flex justify-between items-center mt-2">
+                    <p class="font-bold">R$ 19.99</p>
+                    <button class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                    data-name="Drink Mágico"
+                    data-price="19.99"
+                    >
+                        <i class="fa fa-cart-plus text-lg text-white"></i>
+                    </button>
+                </div>
+           
+            </div>
+        </div>
+            <!-- Fim Produto Item-->
+
+            <div class="flex gap-2">
+                <img src="drink4.jpg"
+                 alt="Drink Mágico"
+                 class="w-28 h-28 rounded-md shadow-sm hover:scale-110 hover:-rotate-2 duration-300"
+                 >
+                <div>
+                    <p class="font-bold">Drink Mágico-Sabor-Morango</p>
+                    <p class="text-sm"> Drink com um sabor mágico com sabores únicos a sua escolha</p>
+                    <div class="flex justify-between items-center mt-2">
+                        <p class="font-bold">R$ 15.99</p>
+                        <button class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                        data-name="Drink Mágico-Sabor-Morango"
+                        data-price="15.99"
+                        >
+                            <i class="fa fa-cart-plus text-lg text-white"></i>
+                        </button>
+                    </div>
+               
+                </div>
+            </div>
+
+            <div class="flex gap-2">
+                <img src="drink3.jpg"
+                 alt="Drink Mágico"
+                 class="w-28 h-28 rounded-md shadow-sm hover:scale-110 hover:-rotate-2 duration-300"
+                 >
+                <div>
+                    <p class="font-bold">Drink Mágico-Sabor-Lima</p>
+                    <p class="text-sm"> Drink com um sabor mágico com sabores únicos a sua escolha</p>
+                    <div class="flex justify-between items-center mt-2">
+                        <p class="font-bold">R$ 16.99</p>
+                        <button class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                        data-name="Drink Mágico-Sabor-Lima"
+                        data-price="16.99"
+                        >
+                            <i class="fa fa-cart-plus text-lg text-white"></i>
+                        </button>
+                    </div>
+               
+                </div>
+            </div>
+
+
+            <div class="flex gap-2">
+                <img src="drink2.jpg"
+                 alt="Drink Mágico"
+                 class="w-28 h-28 rounded-md shadow-sm hover:scale-110 hover:-rotate-2 duration-300"
+                 >
+                <div>
+                    <p class="font-bold">Drink Mágico-Sabor-Limão</p>
+                    <p class="text-sm"> Drink com um sabor mágico com sabores únicos a sua escolha</p>
+                    <div class="flex justify-between items-center mt-2">
+                        <p class="font-bold">R$ 20.99</p>
+                        <button class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                        data-name="Drink Mágico-Sabor-Limão"
+                        data-price="20.99"
+                        >
+                            <i class="fa fa-cart-plus text-lg text-white"></i>
+                        </button>
+                    </div>
+               
+                </div>
+            </div>
+
+
+        </main>
+
+        <div class="mx-auto max-w-7xl px-2 my-2">
+            <h2 class="font-bold text-2xl md:text-3xl my-5">
+                Blends Mágicos
+            </h2>
+       
+            <!--Grid Blends-->
+       <div class="grid grid-cols-1 gap-7 md:gap-10 mx-auto max-w-7xl md:grid-cols-2 px-2 mb-16" id="menu">
+
+        <div class="flex gap-2">
+            <img src="blend.jpg"
+             alt="Blend Mágico Vermelho"
+             class="w-28 h-28 rounded-md shadow-sm hover:scale-110 hover:-rotate-2 duration-300"
+             >
+            <div>
+                <p class="font-bold">Blend Mágico Vermelho</p>
+                <p class="text-sm"> Drink com um sabor mágico com sabores únicos a sua escolha</p>
+                <div class="flex justify-between items-center mt-2">
+                    <p class="font-bold">R$ 30</p>
+                    <button class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                    data-name="Blend Mágico Vermelho"
+                    data-price="30"
+                    >
+                        <i class="fa fa-cart-plus text-lg text-white"></i>
+                    </button>
+                </div>
+           
+            </div>
+        </div>
+
+        <div class="flex gap-2">
+            <img src="blend2.jpeg"
+             alt="Blend Mágico Azul"
+             class="w-28 h-28 rounded-md shadow-sm hover:scale-110 hover:-rotate-2 duration-300"
+             >
+            <div>
+                <p class="font-bold">Blend Mágico Azul</p>
+                <p class="text-sm"> Drink com um sabor mágico com sabores únicos a sua escolha</p>
+                <div class="flex justify-between items-center mt-2">
+                    <p class="font-bold">R$ 35</p>
+                    <button class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                    data-name="Blend mágico Azul"
+                    data-price="35"
+                    >
+                        <i class="fa fa-cart-plus text-lg text-white"></i>
+                    </button>
+                </div>
+           
+            </div>
+        </div>
+
+
+       </div>
+            <!--Fim Grid Blends-->
+        </div>
+
+
+    </div>
+    <!--Fianl Menu-->
+
+    <!-- Modal Cart -->
+    <div class="bg-black/60 w-full h-full fixed top-0 left-0 z-[99] items-center justify-center hidden"
+    id="cart-modal">
+
+        <div class="bg-white p-5 rounded-md min-w-[90%] md:min-w-[600px]">
+            <h2 class="text-center font-bold text-2xl mb-2"> Meu Carrinho </h2>
+                <div id="cart-itens" class="flex justify-between mb-2 flex-col"></div>
+                <div class="flex justify-between mb-2 flex-col"></div>
+                    <p class="font-bold">Total : <span id="cart-total">0.00</span></p>
+                    
+                    <p class="font-bold">Endereço de entrega</p>
+                    <input type="text" 
+                    placeholder="Digite seu endereço completo..."
+                    id="address"
+                    class="w-full border-2 p-1 rounded my-1">
+                    <p class="text-red-500 hidden" id="address-warn">Digite Seu endereço completo</p>
+                    <div class="flex items-center justify-between mt-5 w-full">
+                        <button id="close-modal-btn">Fechar</button>
+                        <button id="checkout-btn" class="bg-green-500 text-white px-4 py-1 rounded">Finalizar Pedido</button>
+                    </div>
+                </div>
+       
+        </div>
+    </div>
+    
+    
+    <!--Fim Modal Cart -->
+
+
+    <!--Button Card Footer -->
+
+        <footer class="w-full bg-red-500 py-2 fixed bottom-0 z-40 flex items-center justify-center">
+            <button class="flex items-center gap-2 text-white font-bold"
+            id="cart-btn">
+                (<span id="cart-count">0</span>)
+                Meu Carrinho
+                <i class="fa fa-cart-plus text-lg text-white"></i>
+            </button>
+        </footer>
+
+
+    <!--Fim Button Card Footer -->
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="scripts.js" defer></script>
+</body>
+</html>
